@@ -157,7 +157,3 @@ This project demonstrates:
 - Applying basic problem-solving techniques.
 
 ---
-
-## License
-
-This project is developed for educational and learning purposes.
